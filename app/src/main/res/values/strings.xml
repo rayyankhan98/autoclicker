@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">autoclicker</string>
+    <string name="service_desc">Lets the app tap the screen for you</string>
+</resources>
